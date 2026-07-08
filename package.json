@@ -1,0 +1,24 @@
+{
+  "name": "clinic-voice-call-server",
+  "version": "1.0.0",
+  "description": "خادم Node.js لتوليد ملفات النداء الصوتي (TTS) لعيادة د. عقون حسين، وتحديث Firebase برابط الملف بدل الاعتماد على speechSynthesis في المتصفح.",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "firebase-admin": "^12.7.0",
+    "msedge-tts": "^2.0.6"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
